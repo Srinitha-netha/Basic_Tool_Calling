@@ -1,0 +1,13 @@
+streamlit
+fastapi
+uvicorn
+requests
+python-dotenv
+langchain
+langchain-google-genai
+langchain-community
+sqlalchemy
+psycopg2-binary
+tavily-python
+langchain-classic
+psycopg[binary]
