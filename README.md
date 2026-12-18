@@ -1,4 +1,4 @@
-# Basic_Tool_Calling# Basic Tool Calling Application
+# Basic Tool Calling Application
 
 A simple AI-powered application that demonstrates **Tool Calling** and **Database Calling** using Gemini AI, LangChain, FastAPI, Streamlit, and Supabase.
 
