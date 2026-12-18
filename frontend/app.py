@@ -17,7 +17,7 @@ def tool_calling():
             with st.spinner("Searching..."):
 
                 response = requests.post(
-                    "https://YOUR-RENDER-URL.onrender.com/web-search",
+                    "http://127.0.0.1:8000/web-search",
                     json={"question": question}
                 )
 
@@ -62,7 +62,7 @@ def db_calling():
             with st.spinner("Fetching database records..."):
 
                 response = requests.post(
-                    "https://YOUR-RENDER-URL.onrender.com/db-query",
+                    "http://127.0.0.1:8000/db-query",
                     json={"question": question}
                 )
 
